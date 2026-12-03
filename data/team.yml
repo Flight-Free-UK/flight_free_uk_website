@@ -8,6 +8,14 @@ members:
     name: Anna Hughes
     photo: /images/uploads/anna.jpeg
     role: Director
+  - name: Adita Sathish
+    role: Social media intern
+    bio: Nottingham-based Adita has a background in film production and charity
+      volunteering. Growing up in big (often polluted) cities around the world
+      created a passion for building places where people can live healthily
+      without damaging the planet. A dream flight-free trip would be to the
+      artic.
+    photo: /images/uploads/adita_sathish.jpg
   - name: Aukse Budryte
     role: Social media intern
     bio: Dental nurse Aukse is based in Thurrock, Essex, and is passionate about
@@ -24,14 +32,6 @@ members:
       imagine new ways of living together on this finite planet. Her dream
       flight free trip would be to the US, to visit the immense landscapes and
       learn from the community organising going there.
-  - name: Jamie Street
-    role: Social media intern
-    bio: Leicester-based Jamie recently graduated from Brighton University with a BA
-      (hons) in Film and Screen Studies. They are passionate about wildlife
-      conservation and hope to one day have the opportunity to work with their
-      favourite animal, sharks! A dream flight free trip would be to Norway by
-      boat to see the marine life, especially orcas.
-    photo: /images/uploads/jamie_street.jpg
   - name: Lucy Jarrett
     role: Social media intern
     bio: Living in Norwich and studying sustainable development at the University of
@@ -55,15 +55,6 @@ members:
       councillor in Hertford and has enjoyed many flight-free trips including
       cycling holidays and trips to Europe.
     photo: /images/uploads/sarah-hopewell.jpeg
-  - name: Simon Davison
-    role: Events administrator intern
-    bio: Based in Leeds, Simon works as a premium hospitality operator at a 4-star
-      hotel. His BA (Hons) in Environmental Studies and Carbon Literacy
-      certification has led him to volunteering with Flight Free UK in his spare
-      time. A dream flight-free trip would be a scenic rail journey to Scotland
-      to explore the rugged mountains, wild lochs, and remote national parks of
-      the Highlands.
-    photo: /images/uploads/simon_davison.jpg
   - name: Sophie Norstrom
     role: Communications intern
     bio: Philosophy graduate Sophie is passionate about understanding the social,
