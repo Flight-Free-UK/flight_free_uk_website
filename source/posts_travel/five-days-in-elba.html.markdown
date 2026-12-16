@@ -36,6 +36,10 @@ When I had discovered Pianosa was reachable from Elba, I was immediately taken b
 
 The original village is very much derelict, although there was a lot of building work going on. Most of the island has been designated as a nature reserve and you can only go there on a guided tour. As it was pretty hot, I didn’t feel like that and while the other day trippers set off with the guide, I chose to cherish and relish the clean air and the silence on the island: the only sounds were the breeze, the waves and some buzzing insects. A few hours in paradise for me!
 
+![](/images/uploads/leaving-poroferraio_pdw.jpg "Sailing out of Portoferraio, back to Piombino")
+
 Leaving Elba after five days was not quite the end of my holiday: I took a short trip to Ancona, on the east coast, which is close to the village of Morro d’Alba, where one of my favourite Italian reds is produced. Getting there means crossing the extremely beautiful Apennines that feel like the backbone of Italy. 
 
 To get home I took the high speed Frecciarossa to Milan, which skirts the Adriatic as far as Rimini. Another Frecciarossa took me to Turin, then after a night in a hotel it was an early start for the TGV back to Paris, where I travelled through the Alps with the early autumn foliage in magnificent hues.
+
+![](/images/uploads/tgv_pdw.jpg "View from the TGV")
