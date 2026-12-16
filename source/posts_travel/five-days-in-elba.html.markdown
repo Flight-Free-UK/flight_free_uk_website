@@ -8,7 +8,11 @@ summary: The Mediterranean island of Elba is a fascinating and varied holiday
 author: FlightFree UK
 read_time_minute: 4
 ---
-Italy is a great destination for many reasons: the weather, its cuisine and the varied and extensive coastline. It also has a great railway network with affordable fares.
+![](/images/uploads/portoferraio_pdw.jpg "Portoferraio at sundown")
+
+### Italy is a great destination for many reasons: the weather, its cuisine and the varied and extensive coastline. 
+
+##### It also has a great railway network with affordable fares.
 
 Most people have heard of Elba as the place Napoleon Bonaparte was exiled, but you might not know exactly where it is. It sits just off the west Italian coast, close to Corsica, south of Pisa and north of Rome. I decided to go there because I love islands, and because I had already visited St Helena, where Napoleon Bonaparte was banned after he escaped from Elba.
 
