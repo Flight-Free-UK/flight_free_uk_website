@@ -20,11 +20,15 @@ That trip had involved a flight of course, to Cape Town, then a long 112-hour jo
 
 I had been to Italy by train several times before, from London-Paris-Milan by Eurostar and TGV, where the trains go like the clappers until Lyon and from there it is a relatively slow and long journey. This time, I decided to get off the train in Turin, where I had never been before. I can certainly recommend a stopover in this elegant city, where the mighty River Po and the beautiful square add to its splendour.
 
+![](/images/uploads/ferry-to-piombino_pdw.jpg "Awaiting the ferry at Piombino")
+
 I continued my journey the next day on regional trains that took me to the small port town of Piombino in Tuscany, where I caught a ferry to the island of Elba. I travelled in the evening, as the sun was setting, and that was absolutely beautiful. By the time we docked an hour later in Portoferraio, it was dark.
 
 There are several places around the island with connections to Napoleon, such as his official town residence in Portoferraio, his summer home in the hills, the fortresses on the harbour and several museums. Portoferraio is the largest town on the island and very pretty, but it’s noisy and busy with cars and scooters. So while I based myself there, during the days I went to find peace, quiet and fresh air on the various beaches around the island. I explored a different beach in a different part of the island every day, getting there by bus, in order to see as much of the island as I could in the five days that I was there.
 
 The moment you leave Portoferraio, it becomes clear Elba is a mountainous, forested island. I first went to Marciano, another port town, and we were soon going up and up into the mountains, the driver well familiar with the many hairpin bends in the roads. Marciano is a nice little place to visit and the views from the bus are gorgeous, with the outline of the island and its beautiful bays. 
+
+![](/images/uploads/elba-view_pdw.jpg "View from the bus to Marciano")
 
 Even though the island is only 50km across, I still didn't have the time to go to all the places I wanted to go. I went to Cavo (north east) and Rio Marina, and Marina de Campo on the south coast to catch the ferry to Pianosa island.
 
