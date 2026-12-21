@@ -10,7 +10,7 @@ read_time_minute: 4
 ---
 ![](/images/uploads/portoferraio_pdw.jpg "Portoferraio at sundown")
 
-### Italy is a great destination for many reasons: the weather, its cuisine and the varied and extensive coastline. 
+### Italy is a great destination for many reasons: the weather, its cuisine and the varied and extensive coastline.
 
 ##### It also has a great railway network with affordable fares.
 
@@ -26,7 +26,7 @@ I continued my journey the next day on regional trains that took me to the small
 
 There are several places around the island with connections to Napoleon, such as his official town residence in Portoferraio, his summer home in the hills, the fortresses on the harbour and several museums. Portoferraio is the largest town on the island and very pretty, but it’s noisy and busy with cars and scooters. So while I based myself there, during the days I went to find peace, quiet and fresh air on the various beaches around the island. I explored a different beach in a different part of the island every day, getting there by bus, in order to see as much of the island as I could in the five days that I was there.
 
-The moment you leave Portoferraio, it becomes clear Elba is a mountainous, forested island. I first went to Marciano, another port town, and we were soon going up and up into the mountains, the driver well familiar with the many hairpin bends in the roads. Marciano is a nice little place to visit and the views from the bus are gorgeous, with the outline of the island and its beautiful bays. 
+The moment you leave Portoferraio, it becomes clear Elba is a mountainous, forested island. I first went to Marciana, and we were soon going up and up into the mountains, the driver well familiar with the many hairpin bends in the roads. Marciana is a nice little place to visit and the views from the bus are gorgeous, with the outline of the island and its beautiful bays. 
 
 ![](/images/uploads/elba-view_pdw.jpg "View from the bus to Marciano")
 
