@@ -42,7 +42,7 @@ There aren’t many places you can’t reach with a combination of trains, ferri
 
 Our posts '[How to travel by train](/post/how-to-travel-by-train/),' '[How to travel by coach](/post/how-to-travel-by-coach/)' and '[How to travel by ferry](/post/how-to-travel-by-ferry/)' will give you all the tips you need.
 
-![](/images/uploads/how-to-travel-by-ferry_routes.jpg)
+![](/images/uploads/emissions-per-passenger-km.jpg)
 
 ## Start small
 
@@ -54,7 +54,7 @@ H﻿ave a look at our top recommendations [for a UK adventure](https://flightfre
 
 Travelling without flying means no restrictions on luggage, getting up to stretch your legs whenever you want to, and there’s a lot less waiting around and stress. You get more leg room and you can bring your own food and drink. Enjoy the benefits of flight-free travel!
 
-S﻿peaking of perks, have you heard of [Climate Perks](https://www.climateperks.com/)? It's a scheme run by climate charity [Possible](https://www.wearepossible.org/), where people can get paid travel days if they choose to go overland for holidays. See if your company will sign up to the scheme! 
+D﻿epending on your employer, you could even get extra time off work if you travel without flying. [Sustainable Travel Leave](https://www.sustainabletravelleave.org/) is a scheme run by climate charity [Possible](https://www.wearepossible.org/), where people can get paid travel days if they choose to go overland for holidays. See if your company will sign up to the scheme! 
 
 ## Make the journey part of the holiday
 
