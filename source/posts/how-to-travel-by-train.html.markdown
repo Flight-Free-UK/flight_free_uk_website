@@ -35,15 +35,11 @@ There are several websites where you can book trains for international travel. Y
 
 Using RailEurope or Trainline can remove some of the logistical challenges, but it doesn’t always give you the best price (see section on cost below for more on keeping the cost down).
 
-For travel in France you need [SNCF](https://www.sncf.com/en)
-
-For travel in Germany go to [Deutsche Bahn](https://int.bahn.de/en) 
-
-For Spanish trains, go to [Renfe](https://www.renfe.com/es/en)
-
-For trains in Italy, it’s [Trenitalia](https://www.trenitalia.com/en.html)
-
-For Austrian railways, use [OBB](https://www.oebb.at/en/).
+* For travel in France you need [SNCF](https://www.sncf.com/en)
+* For travel in Germany go to [Deutsche Bahn](https://int.bahn.de/en) 
+* For Spanish trains, go to [Renfe](https://www.renfe.com/es/en)
+* For trains in Italy, it’s [Trenitalia](https://www.trenitalia.com/en.html)
+* For Austrian railways, use [OBB](https://www.oebb.at/en/).
 
 ## How to find out which train will get you there
 
