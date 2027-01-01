@@ -9,6 +9,10 @@ summary: '"From 2026, all the undergraduate international field courses at the
 author: FlightFree UK
 read_time_minute: 3
 ---
+
+
+![](/images/uploads/stewart_b.jpg)
+
 ### I decided to stop flying several years ago, initially for work and then for leisure.
 
 ##### I used to fly a lot. As an academic, I’ve had the opportunity to go to a lot of international academic conferences and these are often regarded as ‘rites of passage’ for academics, as a way of establishing networks and generating that ‘wow’ factor when telling other people where you’ve been. 
