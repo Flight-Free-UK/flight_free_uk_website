@@ -9,9 +9,11 @@ summary: Ex-pilot Joel reflects on what led him to leaving his profession and
 author: FlightFree UK
 read_time_minute: 7
 ---
-### I made a pledge not to fly in 2019. 
+![](/images/uploads/joel_w.jpg)
 
-##### The Flight Free UK campaign, plus the UK government's declaration of a Climate Emergency, protests by Extinction Rebellion, Greta Thunberg, and the warning from David Attenborough that the coming decade was critical, had convinced me that I could no longer justify flying for holidays. 
+### I made a pledge not to fly in 2019.
+
+##### The Flight Free UK campaign, plus the UK government's declaration of a Climate Emergency, protests by Extinction Rebellion, Greta Thunberg, and the warning from David Attenborough that the coming decade was critical, had convinced me that I could no longer justify flying for holidays.
 
 Making the decision easier was the fact that we were about to have our second baby – babies in airports and aeroplanes are not much fun for anybody – and what made it easier still was that, having tried some global travel, my favourite place to go on holiday was still the Lake District.
 
@@ -47,7 +49,7 @@ Over the following six months I continued to look for ways to pacify my internal
 
 So what now? It remains my firm belief that we should be flying much, much less. But what I find hopeful, even thrilling, is the thought that this could be easy, if we show how our lives can genuinely be improved by flying less. 
 
-Going flight free in 2019 felt like no sacrifce at all, and I absolutely do not see air travel as a necessity, or a right, or even, in most cases, as beneficial to our happiness. Air travel might shrink the world, but is a shrunken world really what we want? Doesn't a shrunken world reduce the opportunity for adventure? Some of the happiest, wisest and most inspirational people I have ever come across have found joy, wonder, adventure and contentment in the world on their doorsteps. There are many ways to enjoy our planet, and I believe those people who say that slowly, thoughtfully and gently are the most rewarding, never mind being the best for preserving our futures.
+Going flight free in 2019 felt like no sacrifice at all, and I absolutely do not see air travel as a necessity, or a right, or even, in most cases, as beneficial to our happiness. Air travel might shrink the world, but is a shrunken world really what we want? Doesn't a shrunken world reduce the opportunity for adventure? Some of the happiest, wisest and most inspirational people I have ever come across have found joy, wonder, adventure and contentment in the world on their doorsteps. There are many ways to enjoy our planet, and I believe those people who say that slowly, thoughtfully and gently are the most rewarding, never mind being the best for preserving our futures.
 
 I have started a website, substack and podcast called Look Near First, with the intentions of finding and exploring this wisdom and inspiration – I'd love it if you could check it out.
 
