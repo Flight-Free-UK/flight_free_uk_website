@@ -21,8 +21,6 @@ C﻿oach travel is also an excellent option for keeping emissions down: per pers
 
 [CheckMyBus](https://www.checkmybus.co.uk/) is a recommended resource where you can search for coach and bus routes across many different providers, letting you find the cheapest fares and giving plenty of date and time flexibility.
 
-![](/images/uploads/co2-passenger-emissions-chart.jpg "Coach travel is a very carbon-efficient way to get around")
-
 ## N﻿ational Express
 
 P﻿robably the best option for UK travel, the [National Express](https://www.nationalexpress.com/en) serves a wide range of destinations across England, Scotland, Wales, NI and Ireland. It's a fast, efficient and cheap way to travel to cities across the UK and Ireland.
