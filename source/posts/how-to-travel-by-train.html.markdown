@@ -130,6 +130,4 @@ C﻿rossing Paris can be a pain if you have lots of luggage or mobility consider
 
 ## Missed connections
 
-Speak to your train conductor if you have a connection to make, especially if you don’t have long to make it. They will probably be able to tell you the platform you need to go to. Sometimes if the train you’re on is delayed, they will hold your connecting train for you, or at least accept your ticket on the next one. 
-
-##### W﻿e love to hear stories about newbies and aficionados alike taking the train for their holidays, so [get in touch](<mailto: info@flightfree.co.uk>) if you have a story to share!
+Speak to your train conductor if you have a connection to make, especially if you don’t have long to make it. They will probably be able to tell you the platform you need to go to. Sometimes if the train you’re on is delayed, they will hold your connecting train for you, or at least accept your ticket on the next one.
