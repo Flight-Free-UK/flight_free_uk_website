@@ -78,7 +78,7 @@ I﻿f your journey allows, an interchange at Lille is often preferable to an int
 
 It’s possible to travel to London from anywhere in the UK in one day, and there are [cheap accommodation options](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-kings-cross.html) near St Pancras station to facilitate onward travel by Eurostar the following day. Or you could split the journey in Paris (expensive), Lille (much cheaper!) or Brussels, ready to continue the next day.
 
-## Tips for using sleeper trains
+## Sleeper trains
 
 Travelling while you sleep is a great way to make the most of your time and money. There is now an extensive network of sleeper trains across Europe, including two routes in the UK: the [Caledonian Sleeper](https://www.sleeper.scot/) from Scotland to London and the [Night Riviera](https://www.gwr.com/travelling-with-us/night-riviera-sleeper) between London and Plymouth. 
 
