@@ -94,7 +94,7 @@ Far from just being a gap-year rite-of-passage for students, the [Interrail pass
 
 Go to the [Interrail website](https://www.interrail.eu/en) for the options, which include anything from country passes to month-long passes for travel across all 33 Interrail countries. The pass includes travel within your home country as long as you enter Europe on the same day. 
 
-We have a guide to using Interrail on our website [here](/post/how-to-interrail/).
+We have a specific guide to using Interrail [here](/post/how-to-interrail/).
 
 ## How to cross Paris
 
