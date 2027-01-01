@@ -64,10 +64,6 @@ Children aged 4-11 travel for free with Interrail, and you can take up to two ch
 
 Make sure you have booked any seat reservations that are required. Activate your pass and your journey days. It’s a good idea to take screenshots or download tickets or reservations to your device, in case you can’t get online for any reason. Bring everything you need for a comfortable journey: snacks, drinks, a book, plugs and charging cables. Relax and enjoy the journey!
 
-## Interrail or Eurail?
-
-The UK is geographically still part of Europe (if not politically!) so UK residents can buy an Interrail pass. The Eurail pass is for travellers who don’t live in Europe. 
-
 ## On-trip support
 
 In case of technical problems, the ‘help’ team on social media is your best bet: more immediate than email, and usually a quick, efficient and helpful way to resolve whatever your issue is.
