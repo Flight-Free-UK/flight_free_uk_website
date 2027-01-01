@@ -19,8 +19,6 @@ So why change all that?
 
 First, I had an increasing sense of unease in the tension between what I was researching and teaching, and what I was doing. I am a geographer who researches pro-environmental behaviour change, and I teach courses on sustainability. In fact, I research and teach specifically about sustainable mobility. And the most polluting form of transport per passenger kilometre is flying. 
 
-> I am a geographer who researches pro-environmental behaviour change, and I teach courses on sustainability.
-
 Not only that, but as a geographer I lead international field courses, and in the department I work in, travel was predominantly by plane, with several of the field courses offering destinations outside of Europe. I began to question how appropriate it was that we were educating students on the importance of reducing carbon emissions from transport, and yet we flew them to long-haul destinations as well as mainland Europe.
 
 I felt we had to change that and work towards no fly field courses as a way of radically reducing our carbon emissions from education activities and to reflect what we were teaching our students. And I could hardly lobby for that and continue to fly for work myself! For me, it had to stop. 
@@ -39,4 +37,6 @@ Since I stopped flying, I’ve discovered a new world of adventure and some grea
 
 In 2027, I’m off to the Bernese Oberland for a week’s hiking in Switzerland and then a return trip to the Chamonix Valley for a few days of mountain adventure. And a friend of mine fancies a trip to Berlin, so I may even get a trip on a night train to the German capital. 
 
-Taking the pledge to stop flying reflects my professional and personal journey. I view it as a great opportunity to see new places, to travel properly, and to indulge myself in the journey. I don’t miss flying and I now have a European rail journey bucket list that will keep me going for many years to come!
+Taking the pledge to stop flying reflects my professional and personal journey. I view it as a great opportunity to see new places, to travel properly, and to indulge myself in the journey. 
+
+##### I don’t miss flying and I now have a European rail journey bucket list that will keep me going for many years to come!
