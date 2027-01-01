@@ -98,7 +98,7 @@ We have a specific guide to using Interrail [here](/post/how-to-interrail/).
 
 ## How to cross Paris
 
-If you are travelling to anywhere in Spain, Italy, France, Switzerland or Austria, you’ll have to cross Paris to reach the correct station. 
+M﻿any routes into Spain, the south of France, Switzerland and Italy require an interchange in Paris. The Eurostar comes in Gare du Nord, and your onward travel will be from one of the other stations around the city.
 
 ![](/images/uploads/how-to-change-stations-in-paris.jpg)
 
