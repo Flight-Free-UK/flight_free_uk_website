@@ -62,7 +62,7 @@ It is frustrating when trains cost more than planes, and there are some dirt-che
 * air travel is exempt from tax, making it artificially cheap
 * when you factor in transfers, luggage costs etc, the price of the flight gets much closer to the cost of the train
 * bear in mind that when you fly, you’re paying for a small seat and a cattle-herd experience (according to some travellers!), but with a train your money gets you leg room, the ability to get up and move around whenever you like, and great views
-* you might be paying for more than one transport provider e.g. if you have to change trains, whereas the flight will just be one airline, so the cost will be higher
+* you might be paying for more than one transport provider e.g. if you have to change trains, whereas the flight will just be one airline, which also increases the cost
 
 ## Tips for using Eurostar
 
@@ -82,7 +82,7 @@ It’s possible to travel to London from anywhere in the UK in one day, and ther
 
 Travelling while you sleep is a great way to make the most of your time and money. There is now an extensive network of sleeper trains across Europe, including two routes in the UK: the [Caledonian Sleeper](https://www.sleeper.scot/) from Scotland to London and the [Night Riviera](https://www.gwr.com/travelling-with-us/night-riviera-sleeper) between London and Plymouth. 
 
-On the continent, look for [Nightjet](https://www.nightjet.com/en/) (linking Austria, Netherlands, Belgium, Germany, Austria, Switzerland and Italy), [European Sleeper](https://www.europeansleeper.eu/en) (Brussels-Berlin and Prague), and others on this page: <https://www.seat61.com/sleepers.htm> 
+On the continent, look for [Nightjet](https://www.nightjet.com/en/) (run by the Austrian company OBB), which goes to destinations including Germany, Italy, Slovakia, Slovenia and Hungary. The [European Sleeper](https://www.europeansleeper.eu/en) routes include Berlin, Prague and Milan. [Intercités de Nuit](https://www.sncf-connect.com/en-en/intercites/intercites-night) take you overnight to the south of France, and [SJ EuroNight](https://www.nachtexpress.de/en/) goes between Hamburg and Stockholm. You can also take sleeper trains between Prague and Budapest, and Budapest to Bucharest.
 
 Prices vary depending on whether you go for a berth (full bed), a couchette (bunk beds that fold down from the walls) or a seat, but it’s always a bargain compared to a hotel. 
 
