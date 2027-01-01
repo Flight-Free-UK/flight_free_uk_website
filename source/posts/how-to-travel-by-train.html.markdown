@@ -27,6 +27,8 @@ To top it off, the emissions savings are huge. On average, trains in the UK emit
 
 For short-haul flights, the time taken travelling is about the same as the train equivalent by the time you have factored in check-in and transfers. We are firmly of the opinion there are no disadvantages to travelling by train – only advantages!
 
+R﻿ead on for our tips on how to get started with train travel in Europe.
+
 ![](/images/uploads/london-barcelona.jpg)
 
 ## H﻿ow to book
@@ -62,7 +64,7 @@ It is frustrating when trains cost more than planes, and there are some dirt-che
 * bear in mind that when you fly, you’re paying for a small seat and a cattle-herd experience (according to some travellers!), but with a train your money gets you leg room, the ability to get up and move around whenever you like, and great views
 * you might be paying for more than one transport provider e.g. if you have to change trains, whereas the flight will just be one airline, so the cost will be higher
 
-## Tips for using Eurostar 
+## Tips for using Eurostar
 
 If you’re travelling by train to the continent, chances are your journey will begin with the [Eurostar](https://www.eurostar.com/uk-en) (unless you cross to continental Europe on the ferry, then continue by train – see ‘[how to travel by ferry](/post/how-to-travel-by-ferry/)’ for help with that). 
 
@@ -76,7 +78,7 @@ I﻿f your journey allows, an interchange at Lille is often preferable to an int
 
 It’s possible to travel to London from anywhere in the UK in one day, and there are [cheap accommodation options](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-kings-cross.html) near St Pancras station to facilitate onward travel by Eurostar the following day. Or you could split the journey in Paris (expensive), Lille (much cheaper!) or Brussels, ready to continue the next day.
 
-## Tips for using sleeper trains 
+## Tips for using sleeper trains
 
 Travelling while you sleep is a great way to make the most of your time and money. There is now an extensive network of sleeper trains across Europe, including two routes in the UK: the [Caledonian Sleeper](https://www.sleeper.scot/) from Scotland to London and the [Night Riviera](https://www.gwr.com/travelling-with-us/night-riviera-sleeper) between London and Plymouth. 
 
