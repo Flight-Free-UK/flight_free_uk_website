@@ -53,7 +53,7 @@ Trains across Europe work in a similar way to those in the UK. Typically, the sl
 * Try [Interrail](https://www.interrail.eu/en) (see below)
 * [Split your ticket ](https://www.splitmyfare.co.uk)
 * Use slower, local trains
-* U﻿se Eurostar snap or Low Fare Finder
+* U﻿se [Eurostar snap](https://snap.eurostar.com/uk-en) or [Low Fare Finder](https://www.eurostar.com/uk-en/find-lowest-fares)
 
 It is frustrating when trains cost more than planes, and there are some dirt-cheap prices out there. We want to see a much cheaper rail network, and air fares that reflect the environmental cost. Here are some important things to remember about train travel and cost:
 
@@ -71,8 +71,6 @@ The Eurostar is fantastic – easy check-in, comfortable seating, and fast, effi
 T﻿he Eurostar website recommends you arrive 75 minutes ahead of your train departure time. We would suggest this is too early; there is limited space in the departure lounge, and if you arrive early you will be waiting around for a long time without a seat! We recommend arriving 45 minutes before departure, giving you plenty of time to reach the gates before they close (30 minutes before departure). Check-in usually takes less than 10 minutes.
 
 T﻿here are coffee shops and food outlets inside the departure hall, or you can buy food for your journey in St Pancras station itself.
-
-F﻿or cheap fares, book in advance, or try the [lowest-fare finder](https://www.eurostar.com/uk-en/find-lowest-fares) or [Eurostar Snap](https://snap.eurostar.com/uk-en).
 
 I﻿f your journey allows, an interchange at Lille is often preferable to an interchange in Paris. See below for tips on crossing Paris if you need to.
 
