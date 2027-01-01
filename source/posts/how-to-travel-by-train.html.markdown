@@ -45,6 +45,12 @@ For trains in Italy, it’s [Trenitalia](https://www.trenitalia.com/en.html)
 
 For Austrian railways, use [OBB](https://www.oebb.at/en/).
 
+## How to find out which train will get you there
+
+The rail guru Mark Smith, aka [The Man In Seat 61](https://www.seat61.com/), will tell you exactly which trains take you to your desired destination. Find out all you need to know at the encyclopaedic [Seat61.com](https://www.seat61.com/)
+
+Trains across Europe work in a similar way to those in the UK. Typically, the slow local/regional trains are show-up-and-go: you don’t need a reservation or a specific ticket. The high-speed intercity or international trains require advance booking and a reservation. Slower trains will generally be cheaper.
+
 ## How to get the best prices
 
 * Book in advance
@@ -76,18 +82,6 @@ I﻿f your journey allows, an interchange at Lille is often preferable to an int
 
 It’s possible to travel to London from anywhere in the UK in one day, and there are [cheap accommodation options](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-kings-cross.html) near St Pancras station to facilitate onward travel by Eurostar the following day. Or you could split the journey in Paris (expensive), Lille (much cheaper!) or Brussels, ready to continue the next day.
 
-## O﻿nwards travel by high speed train
-
-Like in the UK, countries in continental Europe offer high-speed/intercity trains as well as local/regional trains. In France this is the TGV, in Italy it’s Frecciarossa, in Spain it’s AVE, in Germany ICE. These trains make it very easy to get around in comfort and style. 
-
-High speed trains always require an advanced booking, both in the UK and abroad, and you might find some restriction on luggage and bicycles.
-
-By high speed train it’s possible to reach Berlin, Barcelona or Milan in a single day from the UK.
-
-## Onwards travel by regional train
-
-Local trains are a great option if you want to explore a single country rather than travel across the continent. They are usually cheaper, with no booking required, and you can bring bikes and as much luggage as you like, though the seating is not usually quite as comfortable as high-speed trains and there are limited facilities. But it’s a fantastic option for exploring at lower speed and low cost.
-
 ## Sleeper trains
 
 Travelling while you sleep is a great way to make the most of your time and money. There is now an extensive network of sleeper trains across Europe, including two routes in the UK: the [Caledonian Sleeper](https://www.sleeper.scot/) from Scotland to London and the [Night Riviera](https://www.gwr.com/travelling-with-us/night-riviera-sleeper) between London and Plymouth. 
@@ -108,11 +102,7 @@ UK residents can buy an Interrail pass (it is for residents of Europe, which we 
 
 ## Finding routes and buying tickets
 
-The encyclopaedic website [The Man in Seat 61](http://seat61.com) gives information about travelling to every country in the world without flying, and comes highly recommended. The site will tell you everything you need to know, with maps, pictures of the trains, information on cost and tickets, and tips on making the journey flow smoothly. 
-
-[RailEurope](https://www.raileurope.com/) will sell you tickets for most rail journeys across Europe, regardless of the rail provider. You can also set alerts with Rail Europe that will let you know when tickets go on sale. The [Trainline](https://www.thetrainline.com/) is also a great place to buy tickets for multi-country travel.
-
-Alternatively, go direct to the train provider websites:
+The encyclopaedic website [The Man in Seat 61](http://seat61.com) gives information about travelling to every country in the world without flying, and comes highly recommended. The site will tell you everything you need to know, with maps, pictures of the trains, information on cost and tickets, and tips on making the journey flow smoothly.
 
 O﻿ur website article [How to find routes and destinations](https://flightfree.co.uk/post/how-to-find-routes-and-destinations/) can also help you here.
 
