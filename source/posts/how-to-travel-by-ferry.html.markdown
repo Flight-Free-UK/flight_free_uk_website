@@ -24,9 +24,9 @@ Taking your car on the ferry can remove loads of the hassle from a family holida
 
 The most eco-friendly way to travel by ferry is either as a foot passenger or with a bike, arriving at the port by train. Many ferries cater well for bikes, with bike racks on the Harwich-Hook of Holland ferry (unsurprising for the Dutch destination). 
 
-![Chart showing the emissions for different transport modes. Train is lowest, plane is highest.](/images/uploads/co2-passenger-emissions-chart.jpg)
+![Chart showing the emissions for different transport modes. Train is lowest, plane is highest.](/images/uploads/emissions-per-passenger-km.jpg)
 
-It’s so easy to travel as a foot passenger, with swift check-in times and easy transfers to the port, although check before you travel: the P&O Liverpool-Dublin line, DFDS Dover to Calais and Dunkirk, or Brittany ferries Portsmouth to Le Havre do not carry foot passengers.
+It’s so easy to travel as a foot passenger, with swift check-in times and easy transfers to the port, although check before you travel: the DFDS Dover to Calais and Dunkirk or Brittany ferries Portsmouth to Le Havre do not carry foot passengers.
 
 Best ports for travelling by foot are Newhaven, Fishguard, Harwich, and Holyhead, where the stations are adjacent to the pier. The ports on the other end have a similarly easy transfer to the station, apart from Dublin, where you might want to get a taxi. 
 
@@ -49,7 +49,7 @@ There are five main ferry companies operating out of the UK and Ireland: DFDS, S
 
 [Stena Line](https://www.stenaline.co.uk/) operates between Cairnryan and Belfast, Liverpool (Birkenhead) and Belfast, Holyhead and Dublin, Fishguard and Rosslaire, Rosslaire and Cherbourg, and Harwich and Hoek van Holland. 
 
-[P&O ferries](https://www.poferries.com/en) are on the Dover to Calais route, Hull to Rotterdam, Cairnryan to Larne and Liverpool to Dublin. 
+[P&O ferries](https://www.poferries.com/en) are on the Dover to Calais route, Hull to Rotterdam and Cairnryan to Larne. 
 
 [Brittany Ferries](https://www.brittany-ferries.co.uk/) will take you from Portsmouth to Caen, St Malo, Le Havre, Cherbourg, Bilbao or Santander, Poole to Cherbourg, Plymouth to Roscoff or Santander, Rosslaire to Bilbao, and Cork to Roscoff.
 
