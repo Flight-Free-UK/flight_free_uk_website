@@ -29,23 +29,38 @@ For short-haul flights, the time taken travelling is about the same as the train
 
 ![](/images/uploads/london-barcelona.jpg)
 
-## Cost
+## H﻿ow to book
 
-Trains do often cost more than planes, especially when considering all the dirt-cheap flights out there. However, it’s not always cheaper to fly, and there are some important things to remember about train travel and cost: 
+There are several websites where you can book trains for international travel. You can either use a platform that allows you to book your full trip in one go, like [RailEurope](https://www.raileurope.com/) or [Trainline](https://www.thetrainline.com/), or you can go to the specific rail provider for each country.
 
-* air travel is exempt from tax, making it artificially cheap
-* when you factor in transfers, luggage costs etc, the price of the flight gets much closer to the cost of the train
-* bear in mind that when you fly, you’re paying for a small seat and a cattle-herd experience (according to some travellers!), but with a train your money gets you leg room, the ability to get up and move around whenever you like, and great views
-* you might be paying for more than one transport provider e.g. if you have to change trains, whereas the flight will just be one airline, so naturally the cost will be higher
+Using RailEurope or Trainline can remove some of the logistical challenges, but it doesn’t always give you the best price (see section on cost below for more on keeping the cost down).
 
-Having said all that, it is very possible to get cheap fares! 
+For travel in France you need [SNCF](https://www.sncf.com/en)
+
+For travel in Germany go to [Deutsche Bahn](https://int.bahn.de/en) 
+
+For Spanish trains, go to [Renfe](https://www.renfe.com/es/en)
+
+For trains in Italy, it’s [Trenitalia](https://www.trenitalia.com/en.html)
+
+For Austrian railways, use [OBB](https://www.oebb.at/en/).
+
+## How to get the best prices
 
 * Book in advance
 * Try [Interrail](https://www.interrail.eu/en) (see below)
 * [Split your ticket ](https://www.splitmyfare.co.uk)
 * Use slower, local trains
+* U﻿se Eurostar snap or Low Fare Finder
 
-## Eurostar
+It is frustrating when trains cost more than planes, and there are some dirt-cheap prices out there. We want to see a much cheaper rail network, and air fares that reflect the environmental cost. Here are some important things to remember about train travel and cost:
+
+* air travel is exempt from tax, making it artificially cheap
+* when you factor in transfers, luggage costs etc, the price of the flight gets much closer to the cost of the train
+* bear in mind that when you fly, you’re paying for a small seat and a cattle-herd experience (according to some travellers!), but with a train your money gets you leg room, the ability to get up and move around whenever you like, and great views
+* you might be paying for more than one transport provider e.g. if you have to change trains, whereas the flight will just be one airline, so the cost will be higher
+
+## Tips for using Eurostar 
 
 If you’re travelling by train to the continent, chances are your journey will begin with the [Eurostar](https://www.eurostar.com/uk-en) (unless you cross to continental Europe on the ferry, then continue by train – see ‘[how to travel by ferry](/post/how-to-travel-by-ferry/)’ for help with that). 
 
@@ -97,7 +112,7 @@ The encyclopaedic website [The Man in Seat 61](http://seat61.com) gives informat
 
 [RailEurope](https://www.raileurope.com/) will sell you tickets for most rail journeys across Europe, regardless of the rail provider. You can also set alerts with Rail Europe that will let you know when tickets go on sale. The [Trainline](https://www.thetrainline.com/) is also a great place to buy tickets for multi-country travel.
 
-Alternatively, go direct to the train provider websites: [SNCF](https://www.sncf.com/en) (France), [Deutsche Bahn](https://int.bahn.de/en) (Germany), [Renfe](https://www.renfe.com/es/en) (Spain), [Trenitalia](https://www.trenitalia.com/en.html) (Italy) or [OBB](https://www.oebb.at/en/) (Austria) (see [seat61.com](http://seat61.com) for others).
+Alternatively, go direct to the train provider websites:
 
 O﻿ur website article [How to find routes and destinations](https://flightfree.co.uk/post/how-to-find-routes-and-destinations/) can also help you here.
 
