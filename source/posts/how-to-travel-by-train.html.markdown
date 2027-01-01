@@ -82,7 +82,7 @@ I﻿f your journey allows, an interchange at Lille is often preferable to an int
 
 It’s possible to travel to London from anywhere in the UK in one day, and there are [cheap accommodation options](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-kings-cross.html) near St Pancras station to facilitate onward travel by Eurostar the following day. Or you could split the journey in Paris (expensive), Lille (much cheaper!) or Brussels, ready to continue the next day.
 
-## Sleeper trains
+## Tips for using sleeper trains 
 
 Travelling while you sleep is a great way to make the most of your time and money. There is now an extensive network of sleeper trains across Europe, including two routes in the UK: the [Caledonian Sleeper](https://www.sleeper.scot/) from Scotland to London and the [Night Riviera](https://www.gwr.com/travelling-with-us/night-riviera-sleeper) between London and Plymouth. 
 
@@ -92,25 +92,17 @@ Prices vary depending on whether you go for a berth (full bed), a couchette (bun
 
 S﻿pending a night on a train won't always be your best night's sleep! If you're unlucky, you might be woken to check passports (e.g. crossing from Europe into Asia in Turkey), or for ticket checks, but generally there won't be any stops or announcements during the sleeping hours. There might be strange noises or security lights that don't turn off, so we recommend ear plugs and an eye mask for a peaceful night's sleep. The joy of waking up in a different country soon extinguishes any tiredness! 
 
-## Interrail
+## How to use Interrail 
 
 Far from just being a gap-year rite-of-passage for students, the [Interrail pass](https://www.interrail.eu/en/interrail-passes/global-pass) is a terrific way to see Europe at a bargain price. A pass could reduce the cost of your travel even if you are only going to one destination.
 
-Go to the [Interrail website](https://www.interrail.eu/en) for the options, which include anything from country passes to month-long passes for travel across all 33 Interrail countries. The pass includes travel within your home country as long as you enter Europe on the same day. We have a guide to using Interrail on our website [here](/post/how-to-interrail/).
+Go to the [Interrail website](https://www.interrail.eu/en) for the options, which include anything from country passes to month-long passes for travel across all 33 Interrail countries. The pass includes travel within your home country as long as you enter Europe on the same day. 
 
-UK residents can buy an Interrail pass (it is for residents of Europe, which we are, geographically if not politically). Overseas visitors would need to buy a Eurail pass.
+We have a guide to using Interrail on our website [here](/post/how-to-interrail/).
 
-## Finding routes and buying tickets
+## How to cross Paris
 
-The encyclopaedic website [The Man in Seat 61](http://seat61.com) gives information about travelling to every country in the world without flying, and comes highly recommended. The site will tell you everything you need to know, with maps, pictures of the trains, information on cost and tickets, and tips on making the journey flow smoothly.
-
-O﻿ur website article [How to find routes and destinations](https://flightfree.co.uk/post/how-to-find-routes-and-destinations/) can also help you here.
-
-## Connections 
-
-Speak to your train conductor if you have a connection to make, especially if you don’t have long to make it. They will probably be able to tell you the platform you need to go to. Sometimes if the train you’re on is delayed, they will hold your connecting train for you, or at least accept your ticket on the next one. 
-
-In most cities, there’s only one train station so it’s just a matter of changing platform. In some bigger cities you might have to go to a different station. If you are travelling to anywhere in Spain, Italy, France, Switzerland or Austria, you’ll have to cross Paris to reach the correct station. 
+If you are travelling to anywhere in Spain, Italy, France, Switzerland or Austria, you’ll have to cross Paris to reach the correct station. 
 
 ![](/images/uploads/how-to-change-stations-in-paris.jpg)
 
@@ -135,5 +127,15 @@ Getting to the Gare de Lyon or Gare d’Austerlitz will take just over an hour (
 ###### Bike
 
 Cycling is a terrific way to cross Paris! It’s the fastest and potentially most exciting mode of travelling between stations. Most streets have bike lanes, although you’d need some kind of cycling experience or confidence to attempt this. You can hire a bike if you don't have your own.
+
+## H﻿ow to avoid crossing Paris
+
+C﻿rossing Paris can be a pain if you have lots of luggage or mobility considerations. Go via Lille or Brussels for an easy same-station change. 
+
+## G﻿eneral tips for train travel
+
+Speak to your train conductor if you have a connection to make, especially if you don’t have long to make it. They will probably be able to tell you the platform you need to go to. Sometimes if the train you’re on is delayed, they will hold your connecting train for you, or at least accept your ticket on the next one. 
+
+In most cities, there’s only one train station so it’s just a matter of changing platform. In some bigger cities you might have to go to a different station. 
 
 ##### W﻿e love to hear stories about newbies and aficionados alike taking the train for their holidays, so [get in touch](<mailto: info@flightfree.co.uk>) if you have a story to share!
